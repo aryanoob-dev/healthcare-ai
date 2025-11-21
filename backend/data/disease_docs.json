@@ -1,0 +1,27 @@
+[
+    {
+        "id": "doc1",
+        "title": "Influenza (Flu)",
+        "content": "Influenza is a viral infection that attacks your respiratory system — your nose, throat and lungs. Influenza is commonly called the flu, but it's not the same as stomach 'flu' viruses that cause diarrhea and vomiting. Symptoms include fever, muscle aches, chills and sweats, headache, dry, persistent cough, shortness of breath, tiredness and weakness, runny or stuffy nose, sore throat, and eye pain. The flu is treated with rest and fluids. Prescription antiviral drugs may be prescribed."
+    },
+    {
+        "id": "doc2",
+        "title": "Common Cold",
+        "content": "The common cold is a viral infection of your nose and throat (upper respiratory tract). It's usually harmless, although it might not feel that way. Many types of viruses can cause a common cold. Symptoms include runny or stuffy nose, sore throat, cough, congestion, slight body aches or a mild headache, sneezing, low-grade fever, and generally feeling unwell (malaise). Treatment consists of over-the-counter pain relievers and decongestants."
+    },
+    {
+        "id": "doc3",
+        "title": "COVID-19",
+        "content": "COVID-19 is a disease caused by a virus named SARS-CoV-2. Most people with COVID-19 have mild symptoms, but some people can become severely ill. Symptoms include fever or chills, cough, shortness of breath or difficulty breathing, fatigue, muscle or body aches, headache, new loss of taste or smell, sore throat, congestion or runny nose, nausea or vomiting, and diarrhea. Emergency warning signs include trouble breathing, persistent pain or pressure in the chest, new confusion, inability to wake or stay awake, and pale, gray, or blue-colored skin, lips, or nail beds."
+    },
+    {
+        "id": "doc4",
+        "title": "Pneumonia",
+        "content": "Pneumonia is an infection that inflames the air sacs in one or both lungs. The air sacs may fill with fluid or pus (purulent material), causing cough with phlegm or pus, fever, chills, and difficulty breathing. A variety of organisms, including bacteria, viruses and fungi, can cause pneumonia. Symptoms include chest pain when you breathe or cough, confusion or changes in mental awareness (in adults age 65 and older), cough, which may produce phlegm, fatigue, fever, sweating and shaking chills, lower than normal body temperature (in adults older than age 65 and people with weak immune systems), nausea, vomiting or diarrhea, and shortness of breath."
+    },
+    {
+        "id": "doc5",
+        "title": "Bronchitis",
+        "content": "Bronchitis is an inflammation of the lining of your bronchial tubes, which carry air to and from your lungs. People who have bronchitis often cough up thickened mucus, which can be discolored. Bronchitis may be either acute or chronic. Acute bronchitis is very common and often develops from a cold or other respiratory infection. Symptoms include cough, production of mucus (sputum), which can be clear, white, yellowish-gray or green in color — rarely, it may be streaked with blood, fatigue, shortness of breath, slight fever and chills, and chest discomfort."
+    }
+]
